@@ -1,26 +1,35 @@
 <h1 align="center">Hi 👋, I'm Anurag Sarkar</h1>
 
 <h3 align="center">
-Senior Data & Analytics Professional | Business Intelligence | Machine Learning
+Senior BI & Data Analyst | SQL, Power BI, Data Modelling & Automation
 </h3>
 
 <p align="center">
-Turning Data into Business Impact through Analytics, Automation, and Machine Learning
+Turning Data into Business Impact through Business Intelligence, Analytics, and Automation
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=1000&lines=Senior+Data+Analyst+%7C+Business+Analyst;6%2B+Years+of+Analytics+Experience;Python+%7C+SQL+%7C+Power+BI+%7C+Snowflake;Machine+Learning+%7C+Data+Engineering;Building+Scalable+Data+Products;Transforming+Data+Into+Business+Decisions" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=1000&lines=Senior+BI+%26+Data+Analyst+%7C+Business+Analyst;7%2B+Years+of+Analytics+Experience;SQL+%7C+Power+BI+%7C+DAX+%7C+Python;Data+Modelling+%7C+Reporting+Automation;Enterprise+Business+Intelligence;Transforming+Data+Into+Business+Decisions" />
+</p>
+
+<p align="center">
+  <a href="https://anurag-sarkar-bidata-z05r1gx.gamma.site/"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" /></a>
 </p>
 
 ---
 
 # 🚀 About Me
 
-I am a Senior Data & Analytics Professional with **7+ years of experience** delivering Business Intelligence, Machine Learning, and Analytics solutions across Financial Services and Gaming industries.
+I am a Senior BI & Data Analytics professional with **7+ years of experience** delivering enterprise Business Intelligence, data modelling, automated reporting, and analytics solutions across **Asset Management, Retail, and Gaming**.
 
-My expertise lies in building scalable data platforms, developing actionable insights, automating business processes, and enabling organizations to make data-driven decisions.
+Currently working as a **Senior Associate – Business Analyst at Affine Analytics**, I specialize in SQL, Power BI, DAX, Power Query, Python, ETL/ELT, and stakeholder-driven decision support. Previously, I worked as a Senior Data Analyst at Financial Fabric LLC, supporting investment operations overseeing **$450M+ in AUM**.
 
-Currently, I am expanding my expertise into **Data Science, NLP, Deep Learning, Generative AI, Agentic AI & RAG**.
+My focus is on building scalable BI solutions, defining actionable KPIs, improving reporting efficiency, and enabling data-driven business decisions.
+
+Currently, I am expanding my knowledge of **Deep Learning, Generative AI, LLMs, LangChain, LangGraph, LlamaIndex, Agentic AI, and RAG**.
+
+📍 Bengaluru, India
+
 
 ---
 
@@ -28,14 +37,18 @@ Currently, I am expanding my expertise into **Data Science, NLP, Deep Learning, 
 
 | Business Initiative | Impact Delivered |
 |---------------------|------------------|
-| Upgrade Propensity Modeling | Identified 57% of true upgraders across 39M+ customer accounts for a global gaming console organization through a propensity modeling framework. |
-| Customer Acquisition Optimization | Reduced CPA by 47% through targeted segmentation |
-| Regional Demand Forecasting | Enabled region-specific inventory optimization across markets |
-| Customer Segmentation | Identified top 25% of customers driving 65% of platform revenue |
-| Portfolio Analytics Platform | Supported analytics operations for $450M+ AUM investment management |
-| Reporting Automation | Reduced manual effort by 90% |
-| Dashboard Modernization | Reduced reporting latency by 70% |
-| Enterprise Data Warehousing | Improved reporting scalability and analytics performance by 40% |
+| Enterprise Power BI Reporting | Improved reporting efficiency by **90%** through optimized reports, incremental refresh, query folding, and deployment pipelines. |
+| Deployment Automation | Reduced manual deployment effort by **70%** using Power BI parameters across 4 environments. |
+| Secure BI Distribution | Reduced report distribution and access management effort by **60%** through Power BI Apps and RLS. |
+| Portfolio Intelligence Platform | Supported investment operations overseeing **$450M+ AUM**. |
+| Dashboard Modernization | Delivered **20+ Power BI dashboards** for 10+ Portfolio Managers; reduced data retrieval latency by **70%** and preparation effort by **80%**. |
+| Reporting Automation | Developed **50+ SQL assets** and automation workflows, eliminating **90%** of manual reporting effort. |
+| Intraday Risk Analytics | Reduced monitoring effort by **70%** and improved risk-response time by **40%**. |
+| Upgrade Propensity Modeling | Identified **57% of true upgraders** across **39M+ gaming accounts**. |
+| Customer Acquisition Optimization | Reduced customer acquisition cost by **47%** ($18.52 to $9.90). |
+| Customer Segmentation | Analyzed **5M+ accounts**, identifying high-value clusters representing **25% of accounts and 65% of revenue**. |
+| Data Model Optimization | Improved model accuracy by **25%** through client collaboration on KPI definitions and data model design. |
+
 
 ---
 
@@ -43,10 +56,10 @@ Currently, I am expanding my expertise into **Data Science, NLP, Deep Learning, 
 
 | Area | Focus |
 |--------|--------|
-| 🎬 Ongoing Project | [Jajabor AI (AI-Powered Travel Planner)](https://github.com/AnuragS73/JajaborAI-Multi-Agent-Travel-Planner.git) |
-| 📚 Learning | NLP, Deep Learning, Generative AI (Langchain, Langraph, LLmaindex |
+| ✈️ Ongoing Project | [Jajabor AI (AI-Powered Travel Planner)](https://github.com/AnuragS73/JajaborAI-Multi-Agent-Travel-Planner.git) |
+| 📚 Learning | NLP, Deep Learning, Generative AI, LangChain, LangGraph, LlamaIndex, RAG |
 | 🔍 Exploring | Product Analytics, Recommendation Systems, Forecasting Models |
-| 🎯 Career Direction | BI Specialist, Data Science (NLP Specialization), Advanced Analytics |
+| 🎯 Career Direction | Business Intelligence, Business Analysis, Data Analytics, Advanced Analytics |
 
 ---
 
@@ -77,7 +90,7 @@ Movie Recommendation System
 
 ### 💰 Loan Approval Prediction System
 
-End-to-end Machine Learning application for loan approval prediction and risk assessment.
+Two-stage credit risk and loan eligibility solution achieving **0.996 ROC-AUC** for classification and **0.9984 R²** for loan amount prediction.
 
 **Tech Stack**
 
@@ -89,8 +102,34 @@ Python • XGBoost • Scikit-Learn • Pandas • Streamlit
 Loan Approval Prediction System
 </a>
 
+[Live Application](https://2-stage-loan-approval-system-anurags73.streamlit.app/)
+
 </td>
 
+</tr>
+<tr>
+<td width="50%">
+
+### 📱 Telecom Customer Churn Prediction
+
+Probability-based churn scoring and threshold optimization for targeted customer retention.
+
+**Tech Stack**
+
+Python • Pandas • NumPy • Scikit-Learn • Streamlit
+
+[Repository](https://github.com/AnuragS73/customer_churn) • [Live Application](https://customerchurn-anurags73.streamlit.app/)
+
+</td>
+<td width="50%">
+
+### ✈️ Jajabor AI – AI-Powered Travel Planner
+
+Personal AI travel planning project currently being developed and enhanced.
+
+[Repository](https://github.com/AnuragS73/JajaborAI-Multi-Agent-Travel-Planner.git)
+
+</td>
 </tr>
 </table>
 
@@ -102,11 +141,12 @@ Loan Approval Prediction System
 |----------|------------|
 | 📊 Analytics | Business Analytics, Product Analytics, Customer Analytics, Portfolio Analytics, KPI Development, Executive Reporting |
 | 🤖 Machine Learning | Classification, Regression, Clustering, Recommendation Systems, Propensity Modeling, Demand Forecasting |
-| 🏗️ Data Engineering | Data Warehousing, ETL/ELT Pipelines, Data Modeling, SQL Optimization, Workflow Automation, Data Governance |
-| 📈 Visualization | Power BI, Dashboard Development, Data Storytelling, DAX, Power Query |
+| 🏗️ Data Engineering | Data Warehousing, ETL/ELT, Fact-Dimension Modelling, Star Schema, SQL Optimization, Data Validation, Data Lineage |
+| 📈 Visualization | Power BI Desktop & Service, Power BI Apps, DAX, Power Query, Query Folding, Incremental Refresh, Deployment Pipelines, RLS, What-If & Field Parameters |
 | ☁️ Cloud & Databases | Snowflake, Azure Data Explorer, SQL Server, MySQL, Amazon Redshift |
 | 💻 Programming | Python, SQL, KQL, DAX |
-| ⚙️ Automation | Power Automate, Reporting Automation, Process Optimization |
+| ⚙️ Automation | Power Automate, Azure Blob Storage, Reporting Automation, Process Optimization |
+| 🌱 Currently Learning | Deep Learning, Generative AI, LLMs, LangChain, LangGraph, LlamaIndex, RAG |
 
 ---
 
@@ -141,6 +181,9 @@ Loan Approval Prediction System
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
 ### Automation & Version Control
 
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
@@ -164,7 +207,8 @@ Loan Approval Prediction System
 - Deep Learning
 - Agentic AI
 - Generative AI
-- RAG
+- Retrieval-Augmented Generation (RAG)
+- LangChain, LangGraph & LlamaIndex
 
 ---
 
@@ -172,7 +216,7 @@ Loan Approval Prediction System
 
 ### Advanced Certification in Data Science & Machine Learning
 
-**E&ICT Academy, IIT Guwahati × Accredian**
+**E&ICT Academy, IIT Guwahati × Accredian** | September 2024
 
 ---
 
@@ -181,6 +225,10 @@ Loan Approval Prediction System
 📧 **Email:** sarkaranurag73@outlook.com
 
 📱 **Phone:** +91 8820215027
+
+🌐 **Portfolio:** [Visit my professional website](https://anurag-sarkar-bidata-z05r1gx.gamma.site/)
+
+📍 **Location:** Bengaluru, India
 
 💼 **LinkedIn:** https://linkedin.com/in/anusarsarkar73
 
@@ -204,4 +252,4 @@ Loan Approval Prediction System
 
 ---
 
-⭐ 🚀 Open to opportunities and discussions in Data Analytics, Business Intelligence, Product Analytics, Data Science, and Machine Learning. If my experience and projects align with your team's needs, I'd be delighted to connect and explore how I can contribute.
+⭐ 🚀 Open to opportunities and discussions in Business Analysis, Data Analytics, Business Intelligence, Product Analytics, and Advanced Analytics. If my experience and projects align with your team's needs, I'd be delighted to connect and explore how I can contribute.
