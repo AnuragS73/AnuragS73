@@ -70,19 +70,11 @@ Currently, I am expanding my knowledge of **Deep Learning, Generative AI, LLMs, 
 
 <td width="50%">
 
-### 🎬 Movie Recommendation System
+### ✈️ Jajabor AI – AI-Powered Travel Planner
 
-Content-based recommendation engine built using TMDB movie data and NLP techniques.
+Personal AI travel planning project currently being developed and enhanced.
 
-**Tech Stack**
-
-Python • NLP • Scikit-Learn • Pandas • Streamlit
-
-🔗 Repository
-
-<a href="https://github.com/AnuragS73/Movie-Recommendation-System">
-Movie Recommendation System
-</a>
+[Repository](https://github.com/AnuragS73/JajaborAI-Multi-Agent-Travel-Planner.git)
 
 </td>
 
@@ -106,30 +98,6 @@ Loan Approval Prediction System
 
 </td>
 
-</tr>
-<tr>
-<td width="50%">
-
-### 📱 Telecom Customer Churn Prediction
-
-Probability-based churn scoring and threshold optimization for targeted customer retention.
-
-**Tech Stack**
-
-Python • Pandas • NumPy • Scikit-Learn • Streamlit
-
-[Repository](https://github.com/AnuragS73/customer_churn) • [Live Application](https://customerchurn-anurags73.streamlit.app/)
-
-</td>
-<td width="50%">
-
-### ✈️ Jajabor AI – AI-Powered Travel Planner
-
-Personal AI travel planning project currently being developed and enhanced.
-
-[Repository](https://github.com/AnuragS73/JajaborAI-Multi-Agent-Travel-Planner.git)
-
-</td>
 </tr>
 </table>
 
@@ -189,6 +157,13 @@ Personal AI travel planning project currently being developed and enhanced.
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### Generative AI & Agentic AI
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-287D75?style=for-the-badge&logo=langgraph&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-34495E?style=for-the-badge)
 
 ---
 
