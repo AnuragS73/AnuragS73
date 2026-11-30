@@ -170,8 +170,15 @@ Loan Approval Prediction System
 # 📊 GitHub Analytics
 
 <p align="center">
+  <a href="https://github.com/AnuragS73">
+    <img width="70%" src="https://streak-stats.demolab.com/?user=AnuragS73&theme=ocean-gradient&hide_border=true" alt="GitHub Streak Stats"/>
+  </a>
+</p>
 
-<img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=AnuragS73&theme=ocean-gradient"/>
+<p align="center">
+  <a href="https://github.com/AnuragS73">
+    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=AnuragS73&bg_color=0D1117&color=58A6FF&line=00BFFF&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+  </a>
 </p>
 
 ---
