@@ -175,12 +175,6 @@ Loan Approval Prediction System
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/AnuragS73">
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=AnuragS73&bg_color=0D1117&color=58A6FF&line=00BFFF&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
-  </a>
-</p>
-
 ---
 
 # 📚 2026 Learning Roadmap
